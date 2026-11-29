@@ -5,8 +5,6 @@ async function notificacao(tipo, msg) {
   divNotificacao.classList.remove("alerta", "sucesso");
   divNotificacao.classList.add("container-notificacao");
   divNotificacao.style.display = "flex";
-
-  console.log(divNotificacao);
   setTimeout(() => {
     divNotificacao.style.display = "none";
   }, 6000);

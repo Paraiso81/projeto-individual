@@ -27,7 +27,7 @@ async function salvarAlteracoesPerfil(btn) {
     msgNome.innerText = nomeValidado.msg;
     setTimeout(() => {
       msgNome.style.display = "none";
-    }, 3000);
+    }, 2000);
     return;
   }
 
@@ -62,7 +62,7 @@ async function confirmarExclusaoConta() {
     closeModal("overlayDeletarConta");
     setTimeout(() => {
       window.location.href = "../index.html";
-    }, 3000);
+    }, 2000);
   } else if (btnConfirmar) {
     btnConfirmar.disabled = false;
   }

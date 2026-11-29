@@ -39,7 +39,7 @@ async function login(btn) {
   if (usuario) {
     setTimeout(() => {
       window.location = "../../pages/dashboard-visao-geral.html";
-    }, 3000);
+    }, 2000);
   } else {
     buttonLoading(btn, false);
     erroLogin.style.display = "block";

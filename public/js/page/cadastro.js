@@ -70,7 +70,7 @@ async function cadastrar(btn) {
   if (sucesso) {
     setTimeout(() => {
       window.location.href = "login.html";
-    }, 3000);
+    }, 2000);
   } else {
     buttonLoading(btn, false);
   }
