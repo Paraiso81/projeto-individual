@@ -22,6 +22,7 @@ async function abrirModalEditarTemporada() {
 async function editarTemporada() {
   const nome = nomeTemporada.value.trim();
   const ano = anoTemporada.value.trim();
+  const anoAtual = new Date().getFullYear();
 
   if (!temporadaId) {
     await notificacao("alerta", "Não foi possível identificar a temporada.");
@@ -38,6 +39,14 @@ async function editarTemporada() {
 
   if (!ano || ano.length !== 4 || isNaN(Number(ano))) {
     await notificacao("alerta", "Informe um ano válido (ex: 2026).");
+    return;
+  }
+
+  if (ano > anoAtual) {
+    await notificacao(
+      "alerta",
+      `O ano não deve ser maior que o ano atual ${anoAtual}`,
+    );
     return;
   }
 
