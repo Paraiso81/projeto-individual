@@ -36,12 +36,12 @@ collection:
         send: true
         store: true
       rebuildPath: true
-  - url: "{{ _.LOCAL_URL }}/temporadas/usuario/2"
+  - url: "{{ _.LOCAL_URL }}/temporadas/usuario/1"
     name: consultarPorUsuario
     meta:
       id: req_44efadbd5bbd4918a09cb5feea50959f
       created: 1793461474445
-      modified: 1795372195258
+      modified: 1795655670165
       isPrivate: false
       description: GET /temporadas/usuario/<usuarioId>
       sortKey: -1793461474445
@@ -128,7 +128,7 @@ environments:
   meta:
     id: env_06f9e23c8579469e4f7529a0deedbee691e1a75c
     created: 1793454734431
-    modified: 1793454869369
+    modified: 1795655684824
     isPrivate: false
   data:
-    LOCAL_URL: http://localhost:3333
+    LOCAL_URL: http://localhost:8080

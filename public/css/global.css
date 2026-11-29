@@ -200,6 +200,36 @@ hr {
   box-shadow: 0 0 0 3px rgba(4, 114, 77, 0.15);
 }
 
+.campo-senha {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.campo-senha input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background-color: transparent;
+  color: var(--cor-painel-escuro);
+}
+
+.btn-olho-senha {
+  background-color: transparent;
+  color: var(--cor-texto-apoio);
+  font-size: var(--fs-nav);
+}
+
+.btn-olho-senha:hover {
+  color: var(--cor-ink-black);
+}
+
+.btn-olho-oculto {
+  display: none;
+}
+
 .input-date {
   width: 45%;
 }

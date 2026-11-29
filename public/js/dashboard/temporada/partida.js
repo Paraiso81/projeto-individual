@@ -46,6 +46,8 @@ async function atualizarDadosTelaPartidas() {
 
 async function defaultValoresDate(inputId) {
   const dadosTemporada = await buscarTemporada();
+  const dataAtual = new Date();
+  console.log(dataAtual)
 
   if (!dadosTemporada || !dadosTemporada[0]) {
     return;

@@ -64,12 +64,12 @@ collection:
         send: true
         store: true
       rebuildPath: true
-  - url: "{{ _.LOCAL_URL }}/usuarios/3"
+  - url: "{{ _.LOCAL_URL }}/usuarios/1"
     name: atualizarUsuario
     meta:
       id: req_b2a7dffc19a7457eb2d96c5f481a073d
       created: 1793411046499
-      modified: 1793483580000
+      modified: 1795655703014
       isPrivate: false
       description: PATCH /usuarios/<usuarioId>
       sortKey: -1793411046499
@@ -78,7 +78,7 @@ collection:
       mimeType: application/json
       text: |-
         {
-        	"nome": "Pedro Ramos Paraiso"
+        	"nome": "Pedro Ramos"
         }
     headers:
       - name: Content-Type

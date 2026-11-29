@@ -16,6 +16,7 @@
     ></script>
 
     <script src="../js/loading.js" defer></script>
+    <script src="../js/visibilidadeSenha.js" defer></script>
     <script src="../js/services/usuario.js" defer></script>
     <script src="../js/page/login.js" defer></script>
     <title>Login - Minha Temporada</title>
@@ -92,12 +93,29 @@
         </div>
         <div class="container-input">
           <label for="iptSenha">Senha</label>
-          <input
-            class="input"
-            type="password"
-            id="iptSenha"
-            placeholder="Digite sua senha"
-          />
+          <div class="input campo-senha">
+            <input
+              type="password"
+              id="iptSenha"
+              placeholder="Digite sua senha"
+            />
+            <button
+              type="button"
+              id="btnVerSenha"
+              class="btn-olho-senha"
+              onclick="verSenha('iptSenha', 'btnVerSenha', 'btnOcultarSenha')"
+            >
+              <i class="fa-solid fa-eye"></i>
+            </button>
+            <button
+              type="button"
+              id="btnOcultarSenha"
+              class="btn-olho-senha btn-olho-oculto"
+              onclick="ocultarSenha('iptSenha', 'btnVerSenha', 'btnOcultarSenha')"
+            >
+              <i class="fa-solid fa-eye-slash"></i>
+            </button>
+          </div>
           <div id="msgSenha" class="msgErro"></div>
         </div>
 
