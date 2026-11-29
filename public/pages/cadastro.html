@@ -15,6 +15,7 @@
     ></script>
 
     <script src="../js/loading.js" defer></script>
+    <script src="../js/visibilidadeSenha.js" defer></script>
     <script src="../js/notificacao.js" defer></script>
     <script src="../js/validacao/nome.js" defer></script>
     <script src="../js/validacao/email.js" defer></script>
@@ -105,22 +106,56 @@
         </div>
         <div class="container-input">
           <label for="iptSenha">Senha</label>
-          <input
-            class="input"
-            type="password"
-            id="iptSenha"
-            placeholder="Mínimo de 8 caracteres"
-          />
+          <div class="input campo-senha">
+            <input
+              type="password"
+              id="iptSenha"
+              placeholder="Mínimo de 8 caracteres"
+            />
+            <button
+              type="button"
+              id="btnVerSenha"
+              class="btn-olho-senha"
+              onclick="verSenha('iptSenha', 'btnVerSenha', 'btnOcultarSenha')"
+            >
+              <i class="fa-solid fa-eye"></i>
+            </button>
+            <button
+              type="button"
+              id="btnOcultarSenha"
+              class="btn-olho-senha btn-olho-oculto"
+              onclick="ocultarSenha('iptSenha', 'btnVerSenha', 'btnOcultarSenha')"
+            >
+              <i class="fa-solid fa-eye-slash"></i>
+            </button>
+          </div>
           <div id="msgSenha" class="msgErro"></div>
         </div>
         <div class="container-input">
-          <label for="iptSenha">Confirmar senha</label>
-          <input
-            class="input"
-            type="password"
-            id="iptConfirmaSenha"
-            placeholder="Digite a senha novamente"
-          />
+          <label for="iptConfirmaSenha">Confirmar senha</label>
+          <div class="input campo-senha">
+            <input
+              type="password"
+              id="iptConfirmaSenha"
+              placeholder="Digite a senha novamente"
+            />
+            <button
+              type="button"
+              id="btnVerConfirmaSenha"
+              class="btn-olho-senha"
+              onclick="verSenha('iptConfirmaSenha', 'btnVerConfirmaSenha', 'btnOcultarConfirmaSenha')"
+            >
+              <i class="fa-solid fa-eye"></i>
+            </button>
+            <button
+              type="button"
+              id="btnOcultarConfirmaSenha"
+              class="btn-olho-senha btn-olho-oculto"
+              onclick="ocultarSenha('iptConfirmaSenha', 'btnVerConfirmaSenha', 'btnOcultarConfirmaSenha')"
+            >
+              <i class="fa-solid fa-eye-slash"></i>
+            </button>
+          </div>
           <div id="msgConfirmaSenha" class="msgErro"></div>
         </div>
 
