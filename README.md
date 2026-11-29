@@ -1,4 +1,4 @@
-# ⚽ Minha Temporada
+# <picture><source media="(prefers-color-scheme: dark)" srcset="./public/assets/logo-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="./public/assets/logo-light.svg" /><img src="./public/assets/logo-light.svg" alt="Logo Minha Temporada" width="28" height="28" align="absmiddle" /></picture> Minha Temporada
 
 Diário de temporada para jogadores de futebol: crie temporadas, registre gols e assistências por partida e acompanhe sua evolução em um dashboard.
 
