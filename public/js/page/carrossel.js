@@ -5,6 +5,31 @@ const imagens = [
       "Campo da escolinha do Lavínia, em São Bernardo do Campo, onde minha relação com o futebol começou.",
   },
   {
+    src: "./assets/carrossel/campeao-lavinia.jpg",
+    legenda:
+      "Meu primeiro título no futebol vestindo a camisa da escolinha do Lavínia.",
+  },
+  {
+    src: "./assets/carrossel/capitacao-time-lavinia.jpg",
+    legenda:
+      "Assumindo a braçadeira de capitão no Lavínia, onde desenvolvi senso de liderança em campo.",
+  },
+  {
+    src: "./assets/carrossel/campeao-bandeirantes.jpg",
+    legenda:
+      "Campeão da Copa Bandeirantes Sub-12 defendendo o Clube MESC.",
+  },
+  {
+    src: "./assets/carrossel/copa-zico-01.jpg",
+    legenda:
+      "Conquista do meu primeiro título da Copa Zico Sub-13 pelo Clube MESC.",
+  },
+  {
+    src: "./assets/carrossel/copa-zico-02.jpg",
+    legenda:
+      "Bicampeão da Copa Zico Sub-13 pelo Clube MESC, consolidando uma sequência de títulos na base.",
+  },
+  {
     src: "./assets/carrossel/maua01.jpg",
     legenda: "Estreia no Campeonato Paulista Sub-15 defendendo o Mauá FC.",
   },
@@ -13,14 +38,9 @@ const imagens = [
     legenda: "Meu primeiro clássico pelo Mauá: Mauá FC x Mauaense FC.",
   },
   {
-    src: "./assets/carrossel/independente01.jpg",
-    legenda:
-      "Campeão da Copa São Bernardo Sub-18 em 2023 pelo Independente FC.",
-  },
-  {
     src: "./assets/carrossel/independente02.jpg",
     legenda:
-      "Comemoração do título da Copa São Bernardo Sub-18, um dos momentos mais marcantes da minha trajetória.",
+      "Campeão da Copa São Bernardo Sub-18 em 2023 pelo Independente FC, um dos momentos mais marcantes da minha trajetória.",
   },
   {
     src: "./assets/carrossel/unidos01.jpg",
@@ -64,4 +84,4 @@ function carrossel() {
 
 setInterval(() => {
   carrossel();
-}, 3000);
+}, 6000);

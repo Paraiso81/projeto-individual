@@ -70,7 +70,7 @@
 .img-carrossel {
   width: 100%;
   aspect-ratio: 4 / 3;
-  object-fit: cover;
+  object-fit: contain;
   border-radius: var(--raio-card);
   animation: img-entrar 0.6s ease-out backwards;
 }
